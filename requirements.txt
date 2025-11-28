@@ -1,0 +1,18 @@
+# requirements.txt
+# Libraries required for the Synthetic Data Generator and Validator (Project 2)
+
+pandas
+numpy
+faker
+sdv
+matplotlib
+seaborn
+scipy
+
+# Additional libraries for future projects (e.g., Project 1: Chat with Gene List)
+# Add other necessary libraries for RAG/ML here as the roadmap progresses, e.g.:
+# google-genai
+# scikit-learn
+# pytorch
+# langchain
+# chromadb
